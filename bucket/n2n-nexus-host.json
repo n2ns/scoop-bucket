@@ -1,16 +1,16 @@
 {
-  "version": "0.19.0",
+  "version": "0.19.1",
   "description": "Host of n2n-nexus: lets Claude Code, Codex, pi and Antigravity conversations find and message each other",
   "homepage": "https://github.com/n2ns/n2n-nexus",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/n2ns/n2n-nexus/releases/download/host-v0.19.0/n2n-nexus-host_0.19.0_windows_amd64.zip",
-      "hash": "5d28fe9f1d25130eaea22a84f365388bc0739a5e0cbc319816363dcf31b01335"
+      "url": "https://github.com/n2ns/n2n-nexus/releases/download/host-v0.19.1/n2n-nexus-host_0.19.1_windows_amd64.zip",
+      "hash": "fd71734a37e539b45ffecd9b8ae99383a5f341a7fd0c70be524a7a3941ce4919"
     },
     "arm64": {
-      "url": "https://github.com/n2ns/n2n-nexus/releases/download/host-v0.19.0/n2n-nexus-host_0.19.0_windows_arm64.zip",
-      "hash": "cce6fc3070570daee2e604d8fb942c87f57e04c99096481243bba94e3e13111a"
+      "url": "https://github.com/n2ns/n2n-nexus/releases/download/host-v0.19.1/n2n-nexus-host_0.19.1_windows_arm64.zip",
+      "hash": "6f939235dd6062fee543142b611da5cffc603f5b7985ac2fbcd2d20affd6e3f8"
     }
   },
   "bin": "n2n-nexus-host.exe",
